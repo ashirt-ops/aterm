@@ -41,7 +41,7 @@ signal-hook = "0.4.4"
 # Console VT input/output modes for ConPTY forwarding and clean stdin-reader
 # shutdown after recording; see src/recorder/windows.rs.
 [target.'cfg(windows)'.dependencies]
-windows-sys = { version = "0.61", features = [
+windows-sys = { version = "0.101", features = [
     "Win32_Foundation",
     "Win32_System_Console",
     "Win32_System_Threading",
